@@ -4,7 +4,6 @@ First and foremost, THANK YOU VERY MUCH! Thank you for purchasing iN Commercial 
 
 # Dependencies
 - ox_lib
-- qb-core
 
 ## OPTIONAL:
 > The script is designed to work with any boat model you choose but we recommend the following model:
